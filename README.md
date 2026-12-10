@@ -27,4 +27,10 @@ Please note that the version number may change; this does not indicate a problem
 This folder covers the most basic data types in JavaScript, including variables, operators, and string manipulation.
 
 ### Expressions
-This folder defines basic expressions in the JavaScript language
+This folder defines basic expressions in the JavaScript language.
+
+### Conditionals
+Conditional statements are used directly to control the flow and output of the program.
+
+### Loops
+Loops are used to automate repetitive tasks.
