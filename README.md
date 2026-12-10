@@ -25,3 +25,6 @@ Please note that the version number may change; this does not indicate a problem
 
 ### Datatypes
 This folder covers the most basic data types in JavaScript, including variables, operators, and string manipulation.
+
+### Expressions
+This folder defines basic expressions in the JavaScript language
