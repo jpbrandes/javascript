@@ -23,14 +23,17 @@ npm --version
 ```
 Please note that the version number may change; this does not indicate a problem.
 
-### Datatypes
+### Datatype
 This folder covers the most basic data types in JavaScript, including variables, operators, and string manipulation.
 
-### Expressions
+### Expression
 This folder defines basic expressions in the JavaScript language.
 
-### Conditionals
+### Conditional
 Conditional statements are used directly to control the flow and output of the program.
 
-### Loops
+### Loop
 Loops are used to automate repetitive tasks.
+
+### Function
+Functions are reusable blocks of code that return some type of usable data.
